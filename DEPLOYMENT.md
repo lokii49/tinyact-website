@@ -1,7 +1,7 @@
 # TinyAct Website Deployment Guide
 
 ## Overview
-This is an Astro-based static site for tinyact.app. The site is optimized for fast loading and SEO.
+This is an Astro-based static site for tinyact.mirrornotes.org. The site is optimized for fast loading and SEO.
 
 ## Local Development
 
@@ -21,7 +21,7 @@ npm run preview
 
 ## Deployment
 
-Push to `main` → GitHub Actions auto-builds and deploys to GitHub Pages → live at tinyact.app.
+Push to `main` → GitHub Actions auto-builds and deploys to GitHub Pages → live at tinyact.mirrornotes.org.
 
 Workflow: `.github/workflows/deploy.yml`
 

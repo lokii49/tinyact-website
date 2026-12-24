@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://tinyact.app',
+  site: 'https://tinyact.mirrornotes.org',
   output: 'static',
   trailingSlash: 'always',
   build: {
